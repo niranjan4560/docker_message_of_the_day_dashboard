@@ -87,4 +87,4 @@ This project was developed as part of Docker Assignment 1 demonstrating:
 
 ## 👨‍💻 Author
 
-Niranjan
+Niranjan N S
